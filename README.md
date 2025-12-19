@@ -131,13 +131,13 @@ http://localhost:5173
 ## 📸 Screenshots
 
 ### Home Page
-![Home Page](./screenshots/home.png)
+![Home Page](https://github.com/Nitishkumar8521/react-ecommerce/blob/main/screenshots/home.jpg)
 
 ### Product Details Page
-![Product Details](./screenshots/details.png)
+![Product Details](https://github.com/Nitishkumar8521/react-ecommerce/blob/main/screenshots/productDetails.jpg)
 
 ### Cart Page
-![Cart Page](./screenshots/cart.png)
+![Cart Page](https://github.com/Nitishkumar8521/react-ecommerce/blob/main/screenshots/cart.jpg)
 
 ## 👤 Author
 
