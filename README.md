@@ -1,16 +1,146 @@
-# React + Vite
+# 🛒 React E-Commerce Application (API Integration)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive e-commerce web application built using **React + Vite**.  
+The application consumes a public API to display products, allows searching, filtering, sorting, viewing product details, and managing a cart (UI only).
 
-Currently, two official plugins are available:
+This project is created as part of a **React Frontend Assignment** to demonstrate API integration, state management, routing, and clean UI design.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🎯 Objective
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+To build a real-world e-commerce frontend application using **React functional components**, **Hooks**, and **Tailwind CSS**, following best practices.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🔗 API Used
+
+- https://dummyjson.com/products  
+
+The API provides:
+- Product list
+- Product details
+- Category, price, rating, images, etc.
+
+---
+
+## 🧩 Features Implemented
+
+### ✅ Mandatory Features
+
+- Product listing fetched from API
+- Product card with:
+  - Image
+  - Title
+  - Price
+  - Rating
+- Search products by name
+- Filter products by category
+- Sort products by:
+  - Price
+  - Rating
+- Product details page using **React Router**
+- Loading, error, and empty states handling
+- Responsive layout (mobile, tablet, desktop)
+
+---
+
+### ⭐ Bonus Features
+
+- Add to Cart (UI only)
+- Cart state managed using **Context API**
+- Cart page with remove functionality
+- Custom hook for API logic (`useProducts`)
+- Clean and reusable component structure
+
+---
+
+## 🛠️ Tech Stack
+
+- **React (Functional Components)**
+- **Vite**
+- **JavaScript (ES6+)**
+- **React Router DOM**
+- **Tailwind CSS**
+- **Context API**
+- **Axios**
+
+---
+
+## 📁 Project Folder Structure
+```bash
+src/
+│
+├── api/
+│ └── productApi.js
+│
+├── components/
+| ├── ErrorMessage.jsx
+| ├── Loader.jsx
+│ ├── Navbar.jsx
+│ ├── ProductCard.jsx
+│ ├── Filters.jsx
+│
+├── context/
+│ └── CartContext.jsx
+│
+├── hooks/
+│ └── useProducts.js
+│
+├── pages/
+│ ├── Home.jsx
+│ ├── ProductDetails.jsx
+│ └── Cart.jsx
+│
+├── App.jsx
+├── main.jsx
+├── index.css
+```
+
+---
+
+## ⚙️ Setup Instructions
+
+### 1️⃣ Clone the Repository
+
+```bash
+git clone https://github.com/Nitishkumar8521/react-ecommerce.git
+cd react-ecommerce
+```
+
+### 2️⃣ Install Dependencies
+```bash
+npm install
+```
+
+### 3️⃣ Install Tailwind CSS (If not already installed)
+```bash
+npm install -D tailwindcss@3 postcss autoprefixer
+```
+
+### 4️⃣ Start Development Server
+```bash
+npm run dev
+```
+
+
+#### The app will run on:
+```bash
+http://localhost:5173
+```
+## 📸 Screenshots
+
+### Home Page
+![Home Page](./screenshots/home.png)
+
+### Product Details Page
+![Product Details](./screenshots/details.png)
+
+### Cart Page
+![Cart Page](./screenshots/cart.png)
+
+## 👤 Author
+
+Nitish Kumar Singh<br />
+B.Tech – Computer Science & Engineering<br />
+Aspiring Frontend / Full Stack Developer<br />
